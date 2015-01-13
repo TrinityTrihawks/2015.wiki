@@ -10,7 +10,6 @@ Cim #4 -Back right drive motor, talon  #4
 Cim #5 -Rack and pinion, open clockwise, close counterclockwise,talon #5 
 
 Mini Cim -turns bolt to raise and lower arms, clockwise turns arms counterclockwise talon #6 
-PG-71 -inverse porportionality between motion of motor and motion of arms talon #7
 
 
 The Drive
@@ -18,3 +17,12 @@ right stick:  y axis: 1,4 together
 right stick:  x axis: 1,3 together, 2,4 together
 left stick: y axis: 2,3 together
 
+Sensors:
+Lidar - for tracking yellow totes in Autonomous
+Single Point  - if Lidar doesn't work, we'll use 2 of these
+
+Autonomous:
+1) Stack 3 totes and bring them into the Auto Zone (goal)
+2) stack a garbage can on a tote and bring it into Auto Zone (requirement)
+3) 2 totes or 2 garbage cans (requirement)
+4) anymore combinations we can think of (requirement)
