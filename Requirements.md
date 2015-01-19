@@ -1,7 +1,7 @@
 Motors
 Cim #1 -Front right drive motor, talon #1
 
-Cim #2 -Front left drive motor, talon #1
+Cim #2 -Front left drive motor, talon #2
 
 Cim #3 -Back left drive motors, talon #3
 
