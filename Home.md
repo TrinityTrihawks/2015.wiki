@@ -1,6 +1,6 @@
 Welcome to the 2015 wiki!
 
-feel free to add useful links here:
+Feel free to add useful links here:
 
 Java tutorial:
 http://docs.oracle.com/javase/tutorial/java/concepts/index.html
