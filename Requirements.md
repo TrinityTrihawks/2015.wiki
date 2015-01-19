@@ -19,10 +19,10 @@ left stick: y axis: 2,3 together
 
 Sensors:
 Lidar - for tracking yellow totes in Autonomous
-Single Point  - if Lidar doesn't work, we'll use 2 of these
+Single Point  - if Lidar doesn't work, we'll use 2 of these.
 
 Autonomous:  
-1) Stack 3 totes and bring them into the Auto Zone (goal)  
-2) stack a garbage can on a tote and bring it into Auto Zone (requirement)  
-3) 2 totes or 2 garbage cans (requirement)  
-4) any other combinations we can think of (requirement)
+1) Stack 3 totes and bring them into the Auto Zone (goal).  
+2) Stack a garbage can on a tote and bring it into Auto Zone (requirement).  
+3) Stack 2 totes or 2 garbage cans (requirement).  
+4) Stack any other combinations we can think of (requirement).
