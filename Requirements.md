@@ -7,7 +7,7 @@ Cim #3 -Back left drive motors, talon #3
 
 Cim #4 -Back right drive motor, talon  #4
 
-Cim #5 -Rack and pinion, open clockwise, close counterclockwise,talon #5 
+Cim #5 -Rack and pinion, open clockwise, close counterclockwise, talon #5 
 
 Mini Cim -turns bolt to raise and lower arms, clockwise turns arms counterclockwise talon #6 
 
