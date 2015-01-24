@@ -14,3 +14,7 @@ http://first.wpi.edu/FRC/roborio/release/docs/java/
 
 Using Limit switches to control behavior
 http://wpilib.screenstepslive.com/s/3120/m/7912/l/170868-using-limit-switches-to-control-behavior
+
+LiDar Comm software (SOPAS)
+
+https://www.mysick.com/eCat.aspx?go=FinderSearch&Cat=Row&At=Fa&Cult=English&FamilyID=235&Category=Software&Selections=54195,54293
