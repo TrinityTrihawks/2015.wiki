@@ -11,3 +11,6 @@ http://wpilib.screenstepslive.com/s/4485/m/13809/l/145309-java-conventions-for-o
 WPI java docs:
 http://first.wpi.edu/FRC/roborio/release/docs/java/
 
+
+Using Limit switches to control behavior
+http://wpilib.screenstepslive.com/s/3120/m/7912/l/170868-using-limit-switches-to-control-behavior
