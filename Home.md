@@ -2,6 +2,9 @@ Welcome to the 2015 wiki!
 
 Feel free to add useful links here:
 
+gitHub cheat sheet:
+https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
+
 Java tutorial:
 http://docs.oracle.com/javase/tutorial/java/concepts/index.html
 
